@@ -1,6 +1,14 @@
+
 # Self-Balancing Robot
+
 <p align="center">
   <b>Exploring robotics through physics, sensors, embedded systems, and feedback control.</b>
+</p>
+
+<p align="center">
+  <a href="https://sonakshyy.github.io/Self_Balancing_Robot/physics_and_control.html">
+    <b>⚡ Launch Interactive Physics & Control Lab</b>
+  </a>
 </p>
 
 ---
@@ -48,8 +56,6 @@ The process is continuous:
 
 ## Engineering Concepts
 
-This project explores the following concepts in robotics and control engineering:
-
 | Concept | Description |
 |---|---|
 | Inverted Pendulum | Understanding the instability of balancing a mass above a pivot |
@@ -63,6 +69,40 @@ This project explores the following concepts in robotics and control engineering
 | DC Motors | Converting electrical signals into mechanical motion |
 | PWM | Controlling motor output using pulse-width modulation |
 | Embedded Systems | Interfacing sensors, processing data, and controlling hardware |
+
+---
+
+# Interactive Physics Laboratory
+
+Explore the physics and engineering behind a self-balancing robot through interactive visual experiments.
+
+<p align="center">
+  <a href="https://sonakshyy.github.io/Self_Balancing_Robot/physics_and_control.html">
+    <b>⚡ OPEN THE INTERACTIVE LAB ↗</b>
+  </a>
+</p>
+
+The interactive visualizer brings the theoretical concepts behind the robot to life through simulations, animations, and hands-on experiments.
+
+### What's inside?
+
+- **Inverted Pendulum:** Visualize instability, centre of mass, gravitational torque, and angular motion.
+- **Accelerometer:** Explore sensor orientation, gravity, acceleration, and MEMS sensing.
+- **Gyroscope:** Understand angular velocity and the Coriolis effect through visual explanations.
+- **MPU6050:** Explore the architecture and functionality of the six-axis inertial measurement unit.
+- **Sensor Fusion:** Understand how accelerometer and gyroscope data complement each other.
+- **PID Controller:** Experiment with controller parameters and observe their influence on system response.
+- **Motor Correction:** Explore how corrective wheel motion helps stabilize the robot.
+- **Feedback Loop:** Visualize the complete sensing, estimation, control, and actuation cycle.
+
+### Source Code
+
+The interactive lab is built using HTML, CSS, and JavaScript and is contained in a self-contained HTML file.
+
+- [Interactive Visualizer — HTML/CSS/JS Source](docs/physics_and_control.html)
+- [View Source on GitHub](https://github.com/sonakshyy/Self_Balancing_Robot/blob/main/docs/physics_and_control.html)
+
+**Run locally:** Clone this repository and open `docs/physics_and_control.html` in your browser.
 
 ---
 
@@ -86,8 +126,8 @@ Detailed documentation exploring the physics and components behind the robot.
 - [Working Principle of a Self-Balancing Robot](docs/working_principle.md)  
   Understand the inverted pendulum, gravitational torque, sensing, orientation estimation, feedback, motor correction, and the complete balancing loop.
 
-- [Physics & Control Systems](docs/physics_and_control.md)  
-  Explore the mathematical foundations of balancing, control theory, dynamic behaviour, and corrective mechanisms.
+- [Interactive Physics & Control Laboratory](https://sonakshyy.github.io/Self_Balancing_Robot/physics_and_control.html)  
+  Experiment with the concepts through interactive visualizations.
 
 ---
 
@@ -117,30 +157,12 @@ Self_Balancing_Robot/
 │   ├── MPU6050.md
 │   ├── accelerometer.md
 │   ├── gyroscope.md
-│   ├── physics_and_control.md
+│   ├── physics_and_control.html
 │   └── working_principle.md
 │
 └── visualizer/
-    └── (Interactive physics visualizer — planned)
+    └── (future extensions)
 ```
-
----
-
-## Interactive Physics Laboratory — Coming Soon
-
-An interactive frontend experience designed to visually explain the physics and engineering behind the robot.
-
-Planned visualizations include:
-
-- An interactive inverted pendulum demonstrating instability and gravitational torque.
-- A 3-axis accelerometer visualization showing how gravity changes with sensor orientation.
-- An animated MEMS gyroscope explaining angular velocity and the Coriolis effect.
-- Sensor fusion experiments comparing accelerometer noise and gyroscope drift.
-- Interactive PID control experiments showing how controller parameters affect system response.
-- Motor correction visualizations demonstrating how wheel movement stabilizes the robot.
-- A complete visual representation of the feedback control loop.
-
-The goal is to turn theoretical robotics concepts into interactive experiments that can be explored directly in a browser.
 
 ---
 
@@ -152,9 +174,9 @@ The goal is to turn theoretical robotics concepts into interactive experiments t
 - [x] Gyroscope fundamentals
 - [x] MPU6050 architecture
 - [x] Working principle documentation
-- [x] Physics and control documentation
-- [ ] Interactive physics visualizer
-- [ ] Detailed component-level visual simulations
+- [x] Interactive physics and control visualizer
+- [x] Interactive sensor and control-system explorations
+- [x] Interactive HTML/CSS/JavaScript lab
 - [ ] Further experimentation and development
 
 ---
@@ -177,8 +199,7 @@ This project aims to develop a deeper understanding of:
 
 Built as a hands-on learning and experimentation project through robotics, electronics, and engineering exploration.
 
-Thanks to MakerSpace for guiding me with this project, it was super fun!
-physics robotics visualizer for this project is on the way :)
+Thanks to MakerSpace for guiding me with this project — it was super fun!
 
 ---
 
